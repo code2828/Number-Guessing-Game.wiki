@@ -1,1 +1,1 @@
-# Welcome to the Number-Guessing-Game wiki! #
+# Welcome to the Number Guessing Game wiki! #
